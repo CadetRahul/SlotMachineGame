@@ -45,6 +45,18 @@ A 2D Slot Machine Game developed using **Unity 6** and **C#**. The game simulate
 - `Packages/` – Unity package dependencies.
 - `ProjectSettings/` – Unity project configuration.
 
+
+## 📸 Game Screenshots
+
+### Main Gameplay
+![Main Game](Screenshot%202026-12-16%20011438.png)
+
+### Gameplay - Result 2
+![Game Result](Screenshot%202026-12-16%20011553.png)
+
+### Gameplay - Result 3
+![Game Result](Screenshot%202026-12-16%20011625.png)
+
 ## 👨‍💻 Developer
 
 **Rahul Pratap**
