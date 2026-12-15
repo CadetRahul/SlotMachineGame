@@ -1,0 +1,56 @@
+# 🎰 Slot Machine Game
+
+A 2D Slot Machine Game developed using **Unity 6** and **C#**. The game simulates a classic casino-style slot machine where players spin reels, test their luck, and earn rewards based on matching symbols.
+
+## 🎮 Features
+
+- Classic slot machine interface.
+- Three spinning reels with different symbols.
+- Starting balance of 1000 points.
+- Spin cost of 50 points.
+- Small Win, Big Win and Jackpot rewards.
+- Dynamic balance updates.
+- Win and Try Again messages.
+- Interactive Spin button.
+
+## 🛠️ Technologies Used
+
+- **Game Engine:** Unity 6
+- **Programming Language:** C#
+- **UI:** Unity UI and TextMeshPro
+- **Platform:** Windows
+
+## 🎯 Game Rules
+
+| Setting | Value |
+|---|---:|
+| Starting Balance | 1000 |
+| Spin Cost | 50 |
+| Small Win Reward | 100 |
+| Big Win Reward | 250 |
+| Jackpot Reward | 500 |
+
+## 🚀 How to Run
+
+1. Clone or download this repository.
+2. Open Unity Hub.
+3. Click **Add Project**.
+4. Select the downloaded `SlotMachineGame` folder.
+5. Open the project using Unity 6.
+6. Open `SlotMachineScene` and press Play.
+
+## 📂 Project Structure
+
+- `Assets/` – Game scripts, sprites, UI and other assets.
+- `Packages/` – Unity package dependencies.
+- `ProjectSettings/` – Unity project configuration.
+
+## 👨‍💻 Developer
+
+**Rahul Pratap**
+
+GitHub: [@CadetRahul](https://github.com/CadetRahul)
+
+---
+
+*Developed as a 2D game development project using Unity and C#.*
