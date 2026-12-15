@@ -57,6 +57,19 @@ A 2D Slot Machine Game developed using **Unity 6** and **C#**. The game simulate
 ### Gameplay - Result 3
 ![Game Result](Screenshot%202026-12-16%20011625.png)
 
+## 🎮 Download & Play
+
+Download the latest Windows build of Slot Machine Game:
+
+[⬇️ Download SlotMachineGame v1.0.0](https://github.com/CadetRahul/SlotMachineGame/releases/download/v1.0.0/SlotMachineGame-Windows.zip)
+
+### How to Run
+1. Download the ZIP file.
+2. Extract the ZIP file.
+3. Open the extracted folder.
+4. Double-click `SlotMachineGame.exe`.
+5. Enjoy the game!
+
 ## 👨‍💻 Developer
 
 **Rahul Pratap**
